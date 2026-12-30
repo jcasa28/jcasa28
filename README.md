@@ -1,3 +1,4 @@
+<img src="./separator.svg" width="100%" alt="" />
 <h1 align="center">Hey, I'm Jesus Casasanta 👋</h1>
 
 <p align="center">
@@ -12,7 +13,7 @@
 
 ---
 
-## About Me
+## 😊 About Me
 
 I'm a Computer Science graduate student at the University of North Texas,
 interested in full-stack development, software engineering, and AI.
@@ -25,45 +26,53 @@ with other developers.
 - Always open to collaborating on open-source projects.
 - Based in Dallas–Fort Worth, Texas.
 
-## Featured Projects
+<img src="./separator.svg" width="100%" alt="" />
 
-### [Local Deep Research](https://github.com/LearningCircuit/local-deep-research)
+<h2>🚀 Featured Projects</h2>
 
-**Open Source Contributor**
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/LearningCircuit/local-deep-research">Local Deep Research</a></h3>
+<strong>Open Source Contributor</strong>
+<p>Contributed to local Ollama model downloads, progress tracking, cancellation, and connection handling.</p>
+<code>Python</code>
+<code>JavaScript</code>
+<code>Ollama API</code>
+<code>GitHub Actions</code>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/jcasa28/PanthersMarketplace">Panthers Marketplace</a></h3>
+<strong>Project Lead &amp; iOS Developer</strong>
+<p>Led a five-member team building an iOS marketplace designed for 30,000+ FIU students. Coordinated sprints, documentation, and code integration.</p>
+<code>Swift</code>
+<code>SwiftUI</code>
+<code>Supabase</code>
+<code>PostgreSQL</code>
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<h3><a href="https://github.com/jcasa28/personal-website">Personal Portfolio</a></h3>
+<p>Responsive developer portfolio showcasing my experience, education, projects, and open-source contributions.</p>
+<code>Next.js</code>
+<code>TypeScript</code>
+<code>Tailwind CSS</code>
+<code>Vercel</code>
+</td>
+</tr>
+</table>
 
-Contributed to the integration of local Ollama model downloads directly
-within the application, including download progress, cancellation,
-and connection handling.
+<img src="./separator.svg" width="100%" alt="" />
 
-`Python` `JavaScript` `Ollama API` `REST APIs` `GitHub Actions`
-
-### [Panthers Marketplace](https://github.com/jcasa28/PanthersMarketplace)
-
-**Project Lead & iOS Developer**
-
-An iOS marketplace designed for a community of 30,000+ FIU students.
-
-Led a eight-member development team, coordinated sprints, delegated tasks,
-managed technical documentation, integrated feature branches, resolved
-merge conflicts, and contributed to authentication.
-
-`Swift` `SwiftUI` `Supabase` `PostgreSQL` `MVVM` `Agile`
-
-### [Personal Portfolio](https://github.com/jcasa28/personal-website)
-
-A responsive personal website showcasing my professional experience,
-education, software projects, and open-source contributions.
-
-`Next.js` `TypeScript` `React` `Tailwind CSS` `Vercel`
-
-## Experience
+## 👨🏼‍💻 Experience 
 
 | Company | Role | Period |
 |---|---|---|
 | Citi | Production Support Summer Analyst | Summer 2025 |
 | Apple | Specialist / Operations | 2024 – 2025 |
 
-## Education
+## 🎓 Education 
 
 - **University of North Texas**
   - M.S. Computer Science — Present
@@ -74,7 +83,9 @@ education, software projects, and open-source contributions.
 - **Miami Dade College**
   - A.A. Computer Information Systems — 2023
 
-## Tech Stack
+<img src="./separator.svg" width="100%" alt="" />
+
+## 💻 Tech Stack
 
 **Languages**
 
@@ -82,6 +93,8 @@ education, software projects, and open-source contributions.
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
@@ -107,8 +120,16 @@ education, software projects, and open-source contributions.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white)
 
-## Hackathons
+<img src="./separator.svg" width="100%" alt="" />
+
+## ⚡️ Hackathons
 
 - MIT Reality Hack — 2025
 - Shellhacks - 2025
@@ -120,3 +141,5 @@ Always happy to collaborate, learn from other developers, and contribute
 to interesting open-source projects.
 
 📧 jsuscasasanta@gmail.com
+
+<img src="./separator.svg" width="100%" alt="" />
